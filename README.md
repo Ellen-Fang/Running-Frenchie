@@ -1,43 +1,52 @@
-# Running Frenchie
+# 🐕 Running Frenchie
 
-**Running Frenchie** is a 2D endless runner game developed with Unity and C#.  
-The story follows a French Bulldog who begins an endless journey through a messy and chaotic city in search of its lost family.
+A cute 2D side-scrolling runner game where a French Bulldog runs through a chaotic city, jumping over obstacles and rolling under barriers. How long can you survive?
 
-Players control the Frenchie as it keeps running forward, jumping over obstacles, rolling under barriers, and trying to survive for as long as possible.
+## 🎮 Play Now
 
-## Story
+**Download and play on itch.io:**  
+👉 [Running Frenchie on itch.io](https://runyusheng.itch.io/running-frenchie)
 
-In a dirty and chaotic city, a little French Bulldog loses its family.  
-To find them again, it starts running through endless streets and unknown obstacles.
+## 📖 About the Game
 
-This journey has no clear ending — only the hope of finding home.
+In a messy city, a little French Bulldog has lost its family. With nothing but hope and determination, it starts running through endless streets filled with obstacles. Help our furry friend survive and find its way home!
 
-## Features
+## ✨ Features
 
-- 2D endless runner gameplay
-- Character animations for running, jumping, and rolling
-- Randomly generated platforms
-- Obstacle avoidance mechanics
-- Score and best score tracking
-- Scrolling city background
-- Intro video and scene transition system
+- 🏃 Side-scrolling endless runner gameplay
+- 🎨 Smooth character animations (running, jumping, rolling)
+- 🎲 Randomly generated obstacles and platforms
+- 📊 Score tracking with personal best
+- 🌃 Scrolling city background
+- 🎬 Intro video and smooth scene transitions
+- 🎯 Simple, intuitive controls
 
-## Built With
+## 🕹️ How to Play
 
-- Unity
-- C#
-- Unity Animator
-- PlayerPrefs
-- VideoPlayer
+1. Visit [Running Frenchie on itch.io](https://runyusheng.itch.io/running-frenchie)
+2. Download the Windows or macOS version
+3. Extract and run the game
+4. Jump and roll to avoid obstacles
+5. Beat your high score!
 
-## Controls
+## ⌨️ Controls
 
 | Key | Action |
 |---|---|
-| Space | Jump |
-| Down Arrow | Roll |
+| **Space** | Jump |
+| **Down Arrow** | Roll |
 
-## Project Status
+## 📱 Platforms
 
-This project is currently a Unity game development practice project.  
-Future improvements may include more obstacles, richer level design, sound effects, UI polish, and additional story elements.
+- Windows
+- macOS
+
+## 🛠️ Built With
+
+- **Unity** – Game engine
+- **C#** – Programming language
+- Unity Animator, PlayerPrefs, VideoPlayer
+
+## 📝 Project Status
+
+A passion project built to practice 2D game development with Unity. Always room to grow! 🚀
