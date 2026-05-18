@@ -47,6 +47,23 @@ In a messy city, a little French Bulldog has lost its family. With nothing but h
 - **C#** – Programming language
 - Unity Animator, PlayerPrefs, VideoPlayer
 
+## � My Contributions
+
+Except for the 2D game assets used in the project, I independently completed the overall development and publishing process, including:
+
+- Designed the game concept, story setting, and gameplay flow
+- Implemented the core 2D endless runner mechanics in Unity
+- Built the character controls (running, jumping, rolling)
+- Set up character animation states and transitions
+- Implemented obstacle avoidance, platform generation, and collision logic
+- Created the score and best score tracking system
+- Built the UI flow (start, gameplay, game over scenes)
+- Added intro video playback and scene transition logic
+- Packaged and built the game for Windows and macOS
+- Published the playable version on itch.io
+- Organized the project repository and README on GitHub
+
 ## 📝 Project Status
 
-A passion project built to practice 2D game development with Unity. Always room to grow! 🚀
+This project is a completed personal Unity game project and is available for Windows and macOS on itch.io.  
+Future improvements may include more obstacles, sound effects, UI polish, and additional story elements.
